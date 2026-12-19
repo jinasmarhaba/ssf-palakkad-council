@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102d24"><meta name="description" content="SSF Palakkad Division Council 2027–28 participant seat allocation">
+  <title>SSF Palakkad Division Council 2027–28</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="participant-body">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="participant-shell">
+    <header class="brand-lockup">
+      <div class="brand-mark">SSF</div>
+      <div class="brand-copy"><div class="brand-title">SSF PALAKKAD DIVISION</div><div class="brand-subtitle">COUNCIL 2027–28</div></div>
+      <span class="brand-rule"></span>
+    </header>
+
+    <section class="hero-card">
+      <div class="eyebrow"><span></span> WELCOME, COUNCILOR</div>
+      <h1>Thank you for<br><em>participating</em> in the Council.</h1>
+      <p class="hero-note">Kindly confirm your details and discover your allocated seat.</p>
+      <div class="gold-divider"><i></i></div>
+
+      <form id="participant-form" class="participant-form">
+        <label for="position">01 <span>Your position</span></label>
+        <div class="select-wrap"><select id="position" required><option value="">Select your position</option></select><b>⌄</b></div>
+
+        <label for="sector">02 <span>Your sector</span></label>
+        <div class="select-wrap"><select id="sector" required disabled><option value="">Select your sector</option></select><b>⌄</b></div>
+
+        <label for="participant">03 <span>Your name</span></label>
+        <div class="select-wrap"><select id="participant" required disabled><option value="">Select your name</option></select><b>⌄</b></div>
+
+        <button class="gold-button" id="continue-button" type="submit" disabled><span>CONFIRM & REVEAL MY SEAT</span><b>↗</b></button>
+        <p class="form-footnote">Your seat can only be claimed once. Please verify your details carefully.</p>
+      </form>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+
+      <section id="scratch-section" class="scratch-section hidden">
+        <div class="success-kicker">YOUR SEAT IS RESERVED</div>
+        <h2>Your seat awaits.</h2>
+        <p class="scratch-instruction">Gently scratch the gold panel to reveal your seat number.</p>
+        <div class="scratch-card" id="scratch-card">
+          <div class="scratch-underlay"><span>YOUR ALLOCATED SEAT</span><strong id="seat-number">—</strong><small id="seat-person"></small></div>
+          <canvas id="scratch-canvas" aria-label="Scratch this panel to reveal your seat number"></canvas>
+          <div class="scratch-hint">SCRATCH TO REVEAL <span>✦</span></div>
+        </div>
+        <div id="final-confirmation" class="final-confirmation hidden"><div class="check-seal">✓</div><p>THANK YOU, <strong id="confirmed-name"></strong></p><h3>Please be seated on</h3><div class="final-seat" id="final-seat"></div><p class="confirmation-note">We look forward to having you with us.</p></div>
+      </section>
+    </section>
+    <footer class="site-footer"><span>SSF PALAKKAD DIVISION</span><span>COUNCIL 2027–28</span></footer>
+  </main>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
